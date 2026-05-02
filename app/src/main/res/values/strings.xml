@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Randy Bellet - Contacts Address Book</string>
+    <string name="category_a_names">A Names</string>
+    <string name="contact_list_intro">Select a contact to view details.</string>
+    <string name="view_details">View Details</string>
+    <string name="back_to_contacts">Back to Contacts</string>
+    <string name="ava_name">Ava Thompson</string>
+    <string name="ava_address">145 Applewood Lane, Albany, NY 12207</string>
+    <string name="ava_phone">(518) 555-0145</string>
+    <string name="ava_email">ava.thompson@example.com</string>
+    <string name="amelia_name">Amelia Reed</string>
+    <string name="amelia_address">82 Ashton Drive, Atlanta, GA 30303</string>
+    <string name="amelia_phone">(404) 555-0198</string>
+    <string name="amelia_email">amelia.reed@example.com</string>
+    <string name="phone_label">Phone:</string>
+    <string name="email_label">Email:</string>
+    <string name="address_label">Address:</string>
+    <string name="contact_photo">Contact photo</string>
+</resources>
